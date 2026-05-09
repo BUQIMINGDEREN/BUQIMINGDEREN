@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:github.com)",
+      "Bash(gh --version)",
+      "Bash(curl -sL \"https://api.github.com/repos/obra/superpowers\")",
+      "WebSearch",
+      "Bash(python *)",
+      "Bash(pip install *)",
+      "Bash(python3 -c ' *)",
+      "Bash(E:/aimodel/photo/python310/python *)"
+    ]
+  }
+}

@@ -1,0 +1,63 @@
+<h2>第3页 · 其他科研项目（一页双栏）</h2>
+<p class="subtitle">两个已完成项目 · 展示技术广度和工程能力</p>
+
+<div class="split">
+  <div class="mockup">
+    <div class="mockup-header">方案 A：左右双栏</div>
+    <div class="mockup-body">
+      <div style="display:grid; grid-template-columns: 1fr 1fr; gap:8px; padding:14px;">
+        <div style="border-left:3px solid #0d47a1; padding:6px 10px;">
+          <div style="font-size:11px; font-weight:700; color:#0d47a1;">智慧农业环境监测</div>
+          <div style="font-size:9px; color:#636e72; margin:3px 0;">2025.3–2025.6</div>
+          <div style="font-size:9px; line-height:1.5;">
+            <b>架构：</b>边缘计算 + MQTT + Node-RED<br>
+            <b>流程：</b>传感器→MQTT→Node-RED→HTTP转换→可视化<br>
+            <b>亮点：</b>端-边-云协同，实时数据可视化
+          </div>
+          <div style="font-size:8px; color:#636e72; margin-top:4px;">标签：IoT · MQTT · Node-RED</div>
+        </div>
+        <div style="border-left:3px solid #00b894; padding:6px 10px;">
+          <div style="font-size:11px; font-weight:700; color:#00b894;">大豆产量预测模型</div>
+          <div style="font-size:9px; color:#636e72; margin:3px 0;">2024.4–2024.6</div>
+          <div style="font-size:9px; line-height:1.5;">
+            <b>方法：</b>ANOVA筛选 + 多模型融合<br>
+            <b>模型：</b>XGBoost + LightGBM + CatBoost<br>
+            <b>亮点：</b>贝叶斯回归元模型，RF确定权重
+          </div>
+          <div style="font-size:8px; color:#636e72; margin-top:4px;">标签：ML · XGBoost · 特征工程</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="mockup">
+    <div class="mockup-header">方案 B：上下时序式</div>
+    <div class="mockup-body">
+      <div style="padding:14px; position:relative;">
+        <div style="position:absolute; left:22px; top:30px; bottom:30px; width:2px; background:#e0e0e0;"></div>
+        <div style="position:relative; padding-left:40px; margin-bottom:12px;">
+          <div style="position:absolute; left:14px; top:4px; width:16px; height:16px; background:#0d47a1; border-radius:50%;"></div>
+          <div style="font-size:11px; font-weight:700; color:#0d47a1;">智慧农业环境监测系统</div>
+          <div style="font-size:9px; color:#636e72;">2025.3–2025.6</div>
+          <div style="font-size:9px; line-height:1.5;">边缘计算架构 · 传感器→MQTT→Node-RED→可视化 · 端边云协同</div>
+        </div>
+        <div style="position:relative; padding-left:40px;">
+          <div style="position:absolute; left:14px; top:4px; width:16px; height:16px; background:#00b894; border-radius:50%;"></div>
+          <div style="font-size:11px; font-weight:700; color:#00b894;">大豆产量预测模型</div>
+          <div style="font-size:9px; color:#636e72;">2024.4–2024.6</div>
+          <div style="font-size:9px; line-height:1.5;">ANOVA特征筛选 · RF+XGBoost+LightGBM+CatBoost融合 · 贝叶斯回归</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="options" style="margin-top:12px;">
+  <div class="option" data-choice="slide3-a" onclick="toggleSelect(this)">
+    <div class="letter">A</div>
+    <div class="content"><h3>左右双栏（推荐）</h3><p>两个项目等权并排，视觉平衡，每个项目独立成块，信息清晰不交叉</p></div>
+  </div>
+  <div class="option" data-choice="slide3-b" onclick="toggleSelect(this)">
+    <div class="letter">B</div>
+    <div class="content"><h3>上下时序式</h3><p>时间线展示，强调项目的时间递进，但每个项目分配空间较少</p></div>
+  </div>
+</div>
